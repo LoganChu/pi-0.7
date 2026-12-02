@@ -1,0 +1,59 @@
+{
+  "prompt": "pick up the red cube and put it in the purple box",
+  "usd": "/home/logan/Desktop/robot_pick_and_place.usd",
+  "start_pose": "droid",
+  "actions": "position",
+  "match_reference": true,
+  "robot_model": "stage",
+  "arm_gains_setting": "ref",
+  "gravity": "off",
+  "solver": "ref",
+  "block_max_z": 0.221,
+  "block_final": [
+    0.5019999742507935,
+    -0.3540000021457672,
+    0.0430000014603138
+  ],
+  "robot": "/Franka",
+  "cameras": {
+    "exterior": "/Franka/panda_link0/ref_exterior_camera",
+    "wrist": "/Franka/Robotiq_2F_85/base_link/ref_wrist_camera"
+  },
+  "open_loop": 15,
+  "arm_gains": {
+    "stiffness": [
+      400.0,
+      400.0,
+      400.0,
+      400.0,
+      400.0,
+      400.0,
+      400.0
+    ],
+    "damping": [
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0
+    ]
+  },
+  "steps": 140,
+  "sim_seconds": 9.33,
+  "success": true,
+  "success_step": 139,
+  "policy_calls": 10,
+  "policy_ms_median": 81.7,
+  "policy_ms_first": 80.5,
+  "updates_per_step": 4,
+  "video": "runs/03_ablation_reference_setup/revert_robot_model__ep5__OK_9.3s__20261125_145447.mp4",
+  "label": "revert_robot_model__ep5__OK_9.3s__20261125_145447",
+  "group": "03_ablation_reference_setup",
+  "condition": "revert_robot_model",
+  "batch": "abl_no_mount",
+  "episode": "ep5",
+  "log": "logs/abl_no_mount_5.log",
+  "original_run_id": "20261125_145447"
+}

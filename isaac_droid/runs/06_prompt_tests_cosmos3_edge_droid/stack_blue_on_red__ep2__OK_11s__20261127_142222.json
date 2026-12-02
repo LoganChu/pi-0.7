@@ -1,0 +1,124 @@
+{
+  "prompt": "put the blue cube on top of the red cube",
+  "usd": "/home/logan/Desktop/robot_pick_and_place.usd",
+  "start_pose": "droid",
+  "actions": "position",
+  "match_reference": true,
+  "robot_model": "ref",
+  "arm_gains_setting": "ref",
+  "gravity": "off",
+  "solver": "ref",
+  "wrist_cam_source": "ref",
+  "gripper": "ref",
+  "gripper_closed_rad": 0.785,
+  "physics_hz": 120,
+  "goals": [
+    "on:blue_block:red_block"
+  ],
+  "goals_met_final": [
+    true
+  ],
+  "placements": {
+    "blue_block": "on red_block",
+    "green_block": "table",
+    "red_block": "table"
+  },
+  "blocks_final": {
+    "blue_block": [
+      0.35,
+      0.057,
+      0.085
+    ],
+    "green_block": [
+      0.282,
+      -0.036,
+      0.039
+    ],
+    "red_block": [
+      0.357,
+      0.064,
+      0.039
+    ]
+  },
+  "blocks_max_z": {
+    "blue_block": 0.157,
+    "green_block": 0.039,
+    "red_block": 0.039
+  },
+  "bin_placements": {
+    "small_KLT": "table",
+    "small_KLT_01": "table"
+  },
+  "bins_final": {
+    "small_KLT": [
+      0.492,
+      -0.425,
+      0.09
+    ],
+    "small_KLT_01": [
+      0.219,
+      -0.442,
+      0.09
+    ]
+  },
+  "bins_max_lift": null,
+  "block_max_z": 0.157,
+  "block_final": [
+    0.35,
+    0.057,
+    0.085
+  ],
+  "robot": "/DroidRef",
+  "cameras": {
+    "exterior": "/DroidRef/panda_link0/ref_exterior_camera",
+    "wrist": "/DroidRef/Gripper/Robotiq_2F_85/base_link/ref_wrist_camera",
+    "exterior_2": "/DroidRef/panda_link0/ref_exterior_2_camera"
+  },
+  "policy": "cosmos",
+  "server_settings": {
+    "guidance": 3.0,
+    "guidance_interval": [
+      960.0,
+      1001.0
+    ],
+    "num_steps": 4,
+    "negative": null
+  },
+  "open_loop": 32,
+  "arm_gains": {
+    "stiffness": [
+      400.0,
+      400.0,
+      400.0,
+      400.0,
+      400.0,
+      400.0,
+      400.0
+    ],
+    "damping": [
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0
+    ]
+  },
+  "steps": 165,
+  "sim_seconds": 11.0,
+  "success": true,
+  "success_step": 164,
+  "policy_calls": 6,
+  "policy_ms_median": 473.8,
+  "policy_ms_first": 479.1,
+  "updates_per_step": 4,
+  "video": "runs/06_prompt_tests_cosmos3_edge_droid/stack_blue_on_red__ep2__OK_11s__20261127_142222.mp4",
+  "label": "stack_blue_on_red__ep2__OK_11s__20261127_142222",
+  "group": "06_prompt_tests_cosmos3_edge_droid",
+  "condition": "stack_blue_on_red",
+  "batch": "pt_cosmos_s_blue_on_red",
+  "episode": "ep2",
+  "log": "logs/pt_cosmos_s_blue_on_red_2.log",
+  "original_run_id": "20261127_142222"
+}

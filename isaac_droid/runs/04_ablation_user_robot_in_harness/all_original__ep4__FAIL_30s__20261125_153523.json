@@ -1,0 +1,63 @@
+{
+  "prompt": "pick up the red cube and put it in the purple box",
+  "usd": "/home/logan/Desktop/robot_pick_and_place.usd",
+  "start_pose": "droid",
+  "actions": "position",
+  "match_reference": true,
+  "robot_model": "stage",
+  "arm_gains_setting": "orig",
+  "gravity": "on",
+  "solver": "orig",
+  "wrist_cam_source": "stage",
+  "gripper": "stage",
+  "gripper_closed_rad": 0.82,
+  "physics_hz": 60,
+  "block_max_z": 0.039,
+  "block_final": [
+    0.3569999933242798,
+    0.06400000303983688,
+    0.039000000804662704
+  ],
+  "robot": "/Franka",
+  "cameras": {
+    "exterior": "/World/Camera",
+    "wrist": "/Franka/panda_hand/Camera"
+  },
+  "open_loop": 8,
+  "arm_gains": {
+    "stiffness": [
+      22918.312,
+      22918.312,
+      22918.312,
+      22918.312,
+      22918.312,
+      22918.312,
+      22918.312
+    ],
+    "damping": [
+      4583.663,
+      4583.663,
+      4583.663,
+      4583.663,
+      4583.663,
+      4583.663,
+      4583.663
+    ]
+  },
+  "steps": 450,
+  "sim_seconds": 30.0,
+  "success": false,
+  "success_step": null,
+  "policy_calls": 57,
+  "policy_ms_median": 81.7,
+  "policy_ms_first": 83.8,
+  "updates_per_step": 4,
+  "video": "runs/04_ablation_user_robot_in_harness/all_original__ep4__FAIL_30s__20261125_153523.mp4",
+  "label": "all_original__ep4__FAIL_30s__20261125_153523",
+  "group": "04_ablation_user_robot_in_harness",
+  "condition": "all_original",
+  "batch": "abl2_h_all_orig",
+  "episode": "ep4",
+  "log": "logs/abl2_h_all_orig_4.log",
+  "original_run_id": "20261125_153523"
+}

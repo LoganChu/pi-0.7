@@ -1,0 +1,59 @@
+{
+  "prompt": "pick up the red cube and put it in the purple box",
+  "usd": "/home/logan/Desktop/robot_pick_and_place.usd",
+  "start_pose": "droid",
+  "actions": "position",
+  "match_reference": true,
+  "robot_model": "ref",
+  "arm_gains_setting": "ref",
+  "gravity": "off",
+  "solver": "orig",
+  "block_max_z": 0.221,
+  "block_final": [
+    0.5130000114440918,
+    -0.3709999918937683,
+    0.0430000014603138
+  ],
+  "robot": "/DroidRef",
+  "cameras": {
+    "exterior": "/DroidRef/panda_link0/ref_exterior_camera",
+    "wrist": "/DroidRef/Gripper/Robotiq_2F_85/base_link/ref_wrist_camera"
+  },
+  "open_loop": 15,
+  "arm_gains": {
+    "stiffness": [
+      400.0,
+      400.0,
+      400.0,
+      400.0,
+      400.0,
+      400.0,
+      400.0
+    ],
+    "damping": [
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0
+    ]
+  },
+  "steps": 117,
+  "sim_seconds": 7.8,
+  "success": true,
+  "success_step": 116,
+  "policy_calls": 8,
+  "policy_ms_median": 82.1,
+  "policy_ms_first": 81.1,
+  "updates_per_step": 4,
+  "video": "runs/03_ablation_reference_setup/revert_solver__ep4__OK_7.8s__20261125_144816.mp4",
+  "label": "revert_solver__ep4__OK_7.8s__20261125_144816",
+  "group": "03_ablation_reference_setup",
+  "condition": "revert_solver",
+  "batch": "abl_no_solver",
+  "episode": "ep4",
+  "log": "logs/abl_no_solver_4.log",
+  "original_run_id": "20261125_144816"
+}

@@ -1,0 +1,96 @@
+{
+  "prompt": "stack the green cube on the blue cube",
+  "usd": "/home/logan/Desktop/robot_pick_and_place.usd",
+  "start_pose": "droid",
+  "actions": "position",
+  "match_reference": true,
+  "robot_model": "ref",
+  "arm_gains_setting": "ref",
+  "gravity": "off",
+  "solver": "ref",
+  "wrist_cam_source": "ref",
+  "gripper": "ref",
+  "gripper_closed_rad": 0.785,
+  "physics_hz": 120,
+  "goals": [
+    "on:green_block:blue_block"
+  ],
+  "goals_met_final": [
+    true
+  ],
+  "placements": {
+    "blue_block": "table",
+    "green_block": "on blue_block",
+    "red_block": "table"
+  },
+  "blocks_final": {
+    "blue_block": [
+      0.408,
+      -0.088,
+      0.039
+    ],
+    "green_block": [
+      0.419,
+      -0.091,
+      0.086
+    ],
+    "red_block": [
+      0.357,
+      0.064,
+      0.039
+    ]
+  },
+  "blocks_max_z": {
+    "blue_block": 0.039,
+    "green_block": 0.148,
+    "red_block": 0.039
+  },
+  "block_max_z": 0.148,
+  "block_final": [
+    0.419,
+    -0.091,
+    0.086
+  ],
+  "robot": "/DroidRef",
+  "cameras": {
+    "exterior": "/DroidRef/panda_link0/ref_exterior_camera",
+    "wrist": "/DroidRef/Gripper/Robotiq_2F_85/base_link/ref_wrist_camera"
+  },
+  "open_loop": 15,
+  "arm_gains": {
+    "stiffness": [
+      400.0,
+      400.0,
+      400.0,
+      400.0,
+      400.0,
+      400.0,
+      400.0
+    ],
+    "damping": [
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0
+    ]
+  },
+  "steps": 311,
+  "sim_seconds": 20.73,
+  "success": true,
+  "success_step": 310,
+  "policy_calls": 21,
+  "policy_ms_median": 80.3,
+  "policy_ms_first": 79.3,
+  "updates_per_step": 4,
+  "video": "runs/05_prompt_tests_openpi_jointpos/stack_green_on_blue__ep2__OK_20.7s__20261125_172501.mp4",
+  "label": "stack_green_on_blue__ep2__OK_20.7s__20261125_172501",
+  "group": "05_prompt_tests_openpi_jointpos",
+  "condition": "stack_green_on_blue",
+  "batch": "pt_s_green_on_blue",
+  "episode": "ep2",
+  "log": "logs/pt_s_green_on_blue_2.log",
+  "original_run_id": "20261125_172501"
+}

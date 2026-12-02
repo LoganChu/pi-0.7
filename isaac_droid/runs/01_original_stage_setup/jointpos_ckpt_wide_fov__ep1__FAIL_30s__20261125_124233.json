@@ -1,0 +1,22 @@
+{
+  "prompt": "pick up the red cube and put it in the purple box",
+  "usd": "/home/logan/Desktop/robot_pick_and_place.usd",
+  "start_pose": "droid",
+  "actions": "position",
+  "steps": 450,
+  "sim_seconds": 30.0,
+  "success": false,
+  "success_step": null,
+  "policy_calls": 57,
+  "policy_ms_median": 80.9,
+  "policy_ms_first": 109.5,
+  "updates_per_step": 4,
+  "video": "runs/01_original_stage_setup/jointpos_ckpt_wide_fov__ep1__FAIL_30s__20261125_124233.mp4",
+  "label": "jointpos_ckpt_wide_fov__ep1__FAIL_30s__20261125_124233",
+  "group": "01_original_stage_setup",
+  "condition": "jointpos_ckpt_wide_fov",
+  "batch": "episode_jointpos_widefov",
+  "episode": "ep1",
+  "log": "logs/episode_jointpos_widefov_1.log",
+  "original_run_id": "20261125_124233"
+}

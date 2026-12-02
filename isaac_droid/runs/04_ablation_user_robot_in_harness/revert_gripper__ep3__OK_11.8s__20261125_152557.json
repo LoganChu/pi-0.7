@@ -1,0 +1,63 @@
+{
+  "prompt": "pick up the red cube and put it in the purple box",
+  "usd": "/home/logan/Desktop/robot_pick_and_place.usd",
+  "start_pose": "droid",
+  "actions": "position",
+  "match_reference": true,
+  "robot_model": "stage",
+  "arm_gains_setting": "orig",
+  "gravity": "on",
+  "solver": "orig",
+  "wrist_cam_source": "ref",
+  "gripper": "stage",
+  "gripper_closed_rad": 0.82,
+  "physics_hz": 120,
+  "block_max_z": 0.255,
+  "block_final": [
+    0.4860000014305115,
+    -0.36399999260902405,
+    0.0430000014603138
+  ],
+  "robot": "/Franka",
+  "cameras": {
+    "exterior": "/Franka/panda_link0/ref_exterior_camera",
+    "wrist": "/Franka/Robotiq_2F_85/base_link/ref_wrist_camera"
+  },
+  "open_loop": 15,
+  "arm_gains": {
+    "stiffness": [
+      22918.312,
+      22918.312,
+      22918.312,
+      22918.312,
+      22918.312,
+      22918.312,
+      22918.312
+    ],
+    "damping": [
+      4583.663,
+      4583.663,
+      4583.663,
+      4583.663,
+      4583.663,
+      4583.663,
+      4583.663
+    ]
+  },
+  "steps": 177,
+  "sim_seconds": 11.8,
+  "success": true,
+  "success_step": 176,
+  "policy_calls": 12,
+  "policy_ms_median": 80.6,
+  "policy_ms_first": 76.5,
+  "updates_per_step": 4,
+  "video": "runs/04_ablation_user_robot_in_harness/revert_gripper__ep3__OK_11.8s__20261125_152557.mp4",
+  "label": "revert_gripper__ep3__OK_11.8s__20261125_152557",
+  "group": "04_ablation_user_robot_in_harness",
+  "condition": "revert_gripper",
+  "batch": "abl2_h_no_gripper",
+  "episode": "ep3",
+  "log": "logs/abl2_h_no_gripper_3.log",
+  "original_run_id": "20261125_152557"
+}

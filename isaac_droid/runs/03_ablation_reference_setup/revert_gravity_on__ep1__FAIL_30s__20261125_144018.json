@@ -1,0 +1,59 @@
+{
+  "prompt": "pick up the red cube and put it in the purple box",
+  "usd": "/home/logan/Desktop/robot_pick_and_place.usd",
+  "start_pose": "droid",
+  "actions": "position",
+  "match_reference": true,
+  "robot_model": "ref",
+  "arm_gains_setting": "ref",
+  "gravity": "on",
+  "solver": "ref",
+  "block_max_z": 0.111,
+  "block_final": [
+    4.122000217437744,
+    -3.049999952316284,
+    -0.7459999918937683
+  ],
+  "robot": "/DroidRef",
+  "cameras": {
+    "exterior": "/DroidRef/panda_link0/ref_exterior_camera",
+    "wrist": "/DroidRef/Gripper/Robotiq_2F_85/base_link/ref_wrist_camera"
+  },
+  "open_loop": 15,
+  "arm_gains": {
+    "stiffness": [
+      400.0,
+      400.0,
+      400.0,
+      400.0,
+      400.0,
+      400.0,
+      400.0
+    ],
+    "damping": [
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0
+    ]
+  },
+  "steps": 450,
+  "sim_seconds": 30.0,
+  "success": false,
+  "success_step": null,
+  "policy_calls": 30,
+  "policy_ms_median": 82.1,
+  "policy_ms_first": 83.9,
+  "updates_per_step": 4,
+  "video": "runs/03_ablation_reference_setup/revert_gravity_on__ep1__FAIL_30s__20261125_144018.mp4",
+  "label": "revert_gravity_on__ep1__FAIL_30s__20261125_144018",
+  "group": "03_ablation_reference_setup",
+  "condition": "revert_gravity_on",
+  "batch": "abl_no_gravity",
+  "episode": "ep1",
+  "log": "logs/abl_no_gravity_1.log",
+  "original_run_id": "20261125_144018"
+}

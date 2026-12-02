@@ -1,0 +1,96 @@
+{
+  "prompt": "stack all three cubes on top of each other",
+  "usd": "/home/logan/Desktop/robot_pick_and_place.usd",
+  "start_pose": "droid",
+  "actions": "position",
+  "match_reference": true,
+  "robot_model": "ref",
+  "arm_gains_setting": "ref",
+  "gravity": "off",
+  "solver": "ref",
+  "wrist_cam_source": "ref",
+  "gripper": "ref",
+  "gripper_closed_rad": 0.785,
+  "physics_hz": 120,
+  "goals": [
+    "tower"
+  ],
+  "goals_met_final": [
+    false
+  ],
+  "placements": {
+    "blue_block": "table, moved 18 cm",
+    "green_block": "on blue_block",
+    "red_block": "table, moved 7 cm"
+  },
+  "blocks_final": {
+    "blue_block": [
+      0.337,
+      0.079,
+      0.039
+    ],
+    "green_block": [
+      0.34,
+      0.08,
+      0.086
+    ],
+    "red_block": [
+      0.29,
+      0.074,
+      0.039
+    ]
+  },
+  "blocks_max_z": {
+    "blue_block": 0.13,
+    "green_block": 0.157,
+    "red_block": 0.044
+  },
+  "block_max_z": 0.13,
+  "block_final": [
+    0.337,
+    0.079,
+    0.039
+  ],
+  "robot": "/DroidRef",
+  "cameras": {
+    "exterior": "/DroidRef/panda_link0/ref_exterior_camera",
+    "wrist": "/DroidRef/Gripper/Robotiq_2F_85/base_link/ref_wrist_camera"
+  },
+  "open_loop": 15,
+  "arm_gains": {
+    "stiffness": [
+      400.0,
+      400.0,
+      400.0,
+      400.0,
+      400.0,
+      400.0,
+      400.0
+    ],
+    "damping": [
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0
+    ]
+  },
+  "steps": 900,
+  "sim_seconds": 60.0,
+  "success": false,
+  "success_step": null,
+  "policy_calls": 60,
+  "policy_ms_median": 80.8,
+  "policy_ms_first": 80.3,
+  "updates_per_step": 4,
+  "video": "runs/05_prompt_tests_openpi_jointpos/stack_tower_of_three__ep4__FAIL_60s__20261125_173611.mp4",
+  "label": "stack_tower_of_three__ep4__FAIL_60s__20261125_173611",
+  "group": "05_prompt_tests_openpi_jointpos",
+  "condition": "stack_tower_of_three",
+  "batch": "pt_s_tower",
+  "episode": "ep4",
+  "log": "logs/pt_s_tower_4.log",
+  "original_run_id": "20261125_173611"
+}

@@ -1,0 +1,4 @@
+franka_robotiq_2f_85_flattened.usd: NVIDIA Isaac Lab-Arena's DROID robot (Franka + Robotiq 2F-85 as mounted on DROID),
+downloaded 2026-11-25 from
+https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/IsaacLab/Arena/assets/robot_library/droid/franka_robotiq_2f_85_flattened.usd
+Used by isaaclab_arena/embodiments/droid/droid.py (github.com/isaac-sim/IsaacLab-Arena); run_droid.py --match-reference loads it.

@@ -1,0 +1,59 @@
+{
+  "prompt": "pick up the red cube and put it in the purple box",
+  "usd": "/home/logan/Desktop/robot_pick_and_place.usd",
+  "start_pose": "droid",
+  "actions": "velocity",
+  "match_reference": true,
+  "robot_model": "ref",
+  "arm_gains_setting": "ref",
+  "gravity": "off",
+  "solver": "ref",
+  "block_max_z": 0.251,
+  "block_final": [
+    0.5429999828338623,
+    -0.36000001430511475,
+    0.04800000041723251
+  ],
+  "robot": "/DroidRef",
+  "cameras": {
+    "exterior": "/DroidRef/panda_link0/ref_exterior_camera",
+    "wrist": "/DroidRef/Gripper/Robotiq_2F_85/base_link/ref_wrist_camera"
+  },
+  "open_loop": 8,
+  "arm_gains": {
+    "stiffness": [
+      400.0,
+      400.0,
+      400.0,
+      400.0,
+      400.0,
+      400.0,
+      400.0
+    ],
+    "damping": [
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0
+    ]
+  },
+  "steps": 243,
+  "sim_seconds": 16.2,
+  "success": true,
+  "success_step": 242,
+  "policy_calls": 31,
+  "policy_ms_median": 80.8,
+  "policy_ms_first": 80.8,
+  "updates_per_step": 4,
+  "video": "runs/03_ablation_reference_setup/velocity_ckpt_openloop8__ep5__OK_16.2s__20261125_150328.mp4",
+  "label": "velocity_ckpt_openloop8__ep5__OK_16.2s__20261125_150328",
+  "group": "03_ablation_reference_setup",
+  "condition": "velocity_ckpt_openloop8",
+  "batch": "abl_no_ckpt_ol8",
+  "episode": "ep5",
+  "log": "logs/abl_no_ckpt_ol8_5.log",
+  "original_run_id": "20261125_150328"
+}

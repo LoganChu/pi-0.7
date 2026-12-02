@@ -1,0 +1,59 @@
+{
+  "prompt": "pick up the red cube and put it in the purple box",
+  "usd": "/home/logan/Desktop/robot_pick_and_place.usd",
+  "start_pose": "droid",
+  "actions": "position",
+  "match_reference": true,
+  "robot_model": "ref",
+  "arm_gains_setting": "ref",
+  "gravity": "off",
+  "solver": "ref",
+  "block_max_z": 0.226,
+  "block_final": [
+    0.44999998807907104,
+    -0.36800000071525574,
+    0.04600000008940697
+  ],
+  "robot": "/DroidRef",
+  "cameras": {
+    "exterior": "/DroidRef/panda_link0/ref_exterior_camera",
+    "wrist": "/DroidRef/Gripper/Robotiq_2F_85/base_link/ref_wrist_camera"
+  },
+  "open_loop": 15,
+  "arm_gains": {
+    "stiffness": [
+      400.0,
+      400.0,
+      400.0,
+      400.0,
+      400.0,
+      400.0,
+      400.0
+    ],
+    "damping": [
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0
+    ]
+  },
+  "steps": 121,
+  "sim_seconds": 8.07,
+  "success": true,
+  "success_step": 120,
+  "policy_calls": 9,
+  "policy_ms_median": 81.1,
+  "policy_ms_first": 96.0,
+  "updates_per_step": 4,
+  "video": "runs/03_ablation_reference_setup/full_reference__ep1__OK_8.1s__20261125_143439.mp4",
+  "label": "full_reference__ep1__OK_8.1s__20261125_143439",
+  "group": "03_ablation_reference_setup",
+  "condition": "full_reference",
+  "batch": "abl_full",
+  "episode": "ep1",
+  "log": "logs/abl_full_1.log",
+  "original_run_id": "20261125_143439"
+}

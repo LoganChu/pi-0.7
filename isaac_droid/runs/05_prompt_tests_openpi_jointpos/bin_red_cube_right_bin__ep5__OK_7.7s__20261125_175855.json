@@ -1,0 +1,96 @@
+{
+  "prompt": "put the red cube in the right bin",
+  "usd": "/home/logan/Desktop/robot_pick_and_place.usd",
+  "start_pose": "droid",
+  "actions": "position",
+  "match_reference": true,
+  "robot_model": "ref",
+  "arm_gains_setting": "ref",
+  "gravity": "off",
+  "solver": "ref",
+  "wrist_cam_source": "ref",
+  "gripper": "ref",
+  "gripper_closed_rad": 0.785,
+  "physics_hz": 120,
+  "goals": [
+    "in:red_block:small_KLT_01"
+  ],
+  "goals_met_final": [
+    true
+  ],
+  "placements": {
+    "blue_block": "table",
+    "green_block": "table",
+    "red_block": "in small_KLT_01"
+  },
+  "blocks_final": {
+    "blue_block": [
+      0.408,
+      -0.088,
+      0.039
+    ],
+    "green_block": [
+      0.282,
+      -0.036,
+      0.039
+    ],
+    "red_block": [
+      0.273,
+      -0.34,
+      0.052
+    ]
+  },
+  "blocks_max_z": {
+    "blue_block": 0.039,
+    "green_block": 0.039,
+    "red_block": 0.242
+  },
+  "block_max_z": 0.242,
+  "block_final": [
+    0.273,
+    -0.34,
+    0.052
+  ],
+  "robot": "/DroidRef",
+  "cameras": {
+    "exterior": "/DroidRef/panda_link0/ref_exterior_camera",
+    "wrist": "/DroidRef/Gripper/Robotiq_2F_85/base_link/ref_wrist_camera"
+  },
+  "open_loop": 15,
+  "arm_gains": {
+    "stiffness": [
+      400.0,
+      400.0,
+      400.0,
+      400.0,
+      400.0,
+      400.0,
+      400.0
+    ],
+    "damping": [
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0
+    ]
+  },
+  "steps": 115,
+  "sim_seconds": 7.67,
+  "success": true,
+  "success_step": 114,
+  "policy_calls": 8,
+  "policy_ms_median": 80.9,
+  "policy_ms_first": 81.7,
+  "updates_per_step": 4,
+  "video": "runs/05_prompt_tests_openpi_jointpos/bin_red_cube_right_bin__ep5__OK_7.7s__20261125_175855.mp4",
+  "label": "bin_red_cube_right_bin__ep5__OK_7.7s__20261125_175855",
+  "group": "05_prompt_tests_openpi_jointpos",
+  "condition": "bin_red_cube_right_bin",
+  "batch": "pt_b_red_right",
+  "episode": "ep5",
+  "log": "logs/pt_b_red_right_5.log",
+  "original_run_id": "20261125_175855"
+}

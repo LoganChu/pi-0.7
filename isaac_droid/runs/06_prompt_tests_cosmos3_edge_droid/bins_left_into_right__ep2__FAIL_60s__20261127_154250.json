@@ -1,0 +1,127 @@
+{
+  "prompt": "put the left bin into the right bin",
+  "usd": "/home/logan/Desktop/robot_pick_and_place.usd",
+  "start_pose": "droid",
+  "actions": "position",
+  "match_reference": true,
+  "robot_model": "ref",
+  "arm_gains_setting": "ref",
+  "gravity": "off",
+  "solver": "ref",
+  "wrist_cam_source": "ref",
+  "gripper": "ref",
+  "gripper_closed_rad": 0.785,
+  "physics_hz": 120,
+  "goals": [
+    "on:small_KLT:small_KLT_01"
+  ],
+  "goals_met_final": [
+    false
+  ],
+  "placements": {
+    "blue_block": "in small_KLT",
+    "green_block": "table",
+    "red_block": "table"
+  },
+  "blocks_final": {
+    "blue_block": [
+      0.319,
+      -0.189,
+      0.059
+    ],
+    "green_block": [
+      0.282,
+      -0.035,
+      0.039
+    ],
+    "red_block": [
+      0.357,
+      0.064,
+      0.039
+    ]
+  },
+  "blocks_max_z": {
+    "blue_block": 0.277,
+    "green_block": 0.039,
+    "red_block": 0.039
+  },
+  "bin_placements": {
+    "small_KLT": "table, moved 33 cm",
+    "small_KLT_01": "table, moved 12 cm"
+  },
+  "bins_final": {
+    "small_KLT": [
+      0.317,
+      -0.143,
+      0.115
+    ],
+    "small_KLT_01": [
+      0.104,
+      -0.467,
+      0.09
+    ]
+  },
+  "bins_max_lift": {
+    "small_KLT": 0.123,
+    "small_KLT_01": 0.012
+  },
+  "block_max_z": 0.277,
+  "block_final": [
+    0.319,
+    -0.189,
+    0.059
+  ],
+  "robot": "/DroidRef",
+  "cameras": {
+    "exterior": "/DroidRef/panda_link0/ref_exterior_camera",
+    "wrist": "/DroidRef/Gripper/Robotiq_2F_85/base_link/ref_wrist_camera",
+    "exterior_2": "/DroidRef/panda_link0/ref_exterior_2_camera"
+  },
+  "policy": "cosmos",
+  "server_settings": {
+    "guidance": 3.0,
+    "guidance_interval": [
+      960.0,
+      1001.0
+    ],
+    "num_steps": 4,
+    "negative": null
+  },
+  "open_loop": 32,
+  "arm_gains": {
+    "stiffness": [
+      400.0,
+      400.0,
+      400.0,
+      400.0,
+      400.0,
+      400.0,
+      400.0
+    ],
+    "damping": [
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0
+    ]
+  },
+  "steps": 900,
+  "sim_seconds": 60.0,
+  "success": false,
+  "success_step": null,
+  "policy_calls": 29,
+  "policy_ms_median": 460.1,
+  "policy_ms_first": 462.1,
+  "updates_per_step": 4,
+  "video": "runs/06_prompt_tests_cosmos3_edge_droid/bins_left_into_right__ep2__FAIL_60s__20261127_154250.mp4",
+  "label": "bins_left_into_right__ep2__FAIL_60s__20261127_154250",
+  "group": "06_prompt_tests_cosmos3_edge_droid",
+  "condition": "bins_left_into_right",
+  "batch": "pt_cosmos_k_left_into_right",
+  "episode": "ep2",
+  "log": "logs/pt_cosmos_k_left_into_right_2.log",
+  "original_run_id": "20261127_154250"
+}

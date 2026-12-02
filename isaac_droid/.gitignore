@@ -1,0 +1,12 @@
+# videos, frame grabs and previews stay on disk (323 MB); the .json sidecars next to them are the record
+runs/**/*.mp4
+runs/**/*.png
+runs/previews/
+# Isaac Sim stdout per episode (bin_order.py reads these; keep locally)
+logs/
+# downloaded NVIDIA asset, see assets/droid_robot/SOURCE.txt
+assets/droid_robot/*.usd
+# msgpack for Isaac Sim's Python: ~/isaacsim/python.sh -m pip install --target .deps msgpack
+.deps/
+__pycache__/
+.ruff_cache/

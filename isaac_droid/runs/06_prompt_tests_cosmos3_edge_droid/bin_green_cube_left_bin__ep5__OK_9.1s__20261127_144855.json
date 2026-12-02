@@ -1,0 +1,124 @@
+{
+  "prompt": "put the green cube in the left bin",
+  "usd": "/home/logan/Desktop/robot_pick_and_place.usd",
+  "start_pose": "droid",
+  "actions": "position",
+  "match_reference": true,
+  "robot_model": "ref",
+  "arm_gains_setting": "ref",
+  "gravity": "off",
+  "solver": "ref",
+  "wrist_cam_source": "ref",
+  "gripper": "ref",
+  "gripper_closed_rad": 0.785,
+  "physics_hz": 120,
+  "goals": [
+    "in:green_block:small_KLT"
+  ],
+  "goals_met_final": [
+    true
+  ],
+  "placements": {
+    "blue_block": "table",
+    "green_block": "in small_KLT",
+    "red_block": "table"
+  },
+  "blocks_final": {
+    "blue_block": [
+      0.408,
+      -0.088,
+      0.039
+    ],
+    "green_block": [
+      0.452,
+      -0.369,
+      0.043
+    ],
+    "red_block": [
+      0.357,
+      0.064,
+      0.039
+    ]
+  },
+  "blocks_max_z": {
+    "blue_block": 0.039,
+    "green_block": 0.339,
+    "red_block": 0.039
+  },
+  "bin_placements": {
+    "small_KLT": "table",
+    "small_KLT_01": "table"
+  },
+  "bins_final": {
+    "small_KLT": [
+      0.492,
+      -0.425,
+      0.09
+    ],
+    "small_KLT_01": [
+      0.219,
+      -0.442,
+      0.09
+    ]
+  },
+  "bins_max_lift": null,
+  "block_max_z": 0.339,
+  "block_final": [
+    0.452,
+    -0.369,
+    0.043
+  ],
+  "robot": "/DroidRef",
+  "cameras": {
+    "exterior": "/DroidRef/panda_link0/ref_exterior_camera",
+    "wrist": "/DroidRef/Gripper/Robotiq_2F_85/base_link/ref_wrist_camera",
+    "exterior_2": "/DroidRef/panda_link0/ref_exterior_2_camera"
+  },
+  "policy": "cosmos",
+  "server_settings": {
+    "guidance": 3.0,
+    "guidance_interval": [
+      960.0,
+      1001.0
+    ],
+    "num_steps": 4,
+    "negative": null
+  },
+  "open_loop": 32,
+  "arm_gains": {
+    "stiffness": [
+      400.0,
+      400.0,
+      400.0,
+      400.0,
+      400.0,
+      400.0,
+      400.0
+    ],
+    "damping": [
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0
+    ]
+  },
+  "steps": 136,
+  "sim_seconds": 9.07,
+  "success": true,
+  "success_step": 135,
+  "policy_calls": 5,
+  "policy_ms_median": 459.5,
+  "policy_ms_first": 454.8,
+  "updates_per_step": 4,
+  "video": "runs/06_prompt_tests_cosmos3_edge_droid/bin_green_cube_left_bin__ep5__OK_9.1s__20261127_144855.mp4",
+  "label": "bin_green_cube_left_bin__ep5__OK_9.1s__20261127_144855",
+  "group": "06_prompt_tests_cosmos3_edge_droid",
+  "condition": "bin_green_cube_left_bin",
+  "batch": "pt_cosmos_b_green_left",
+  "episode": "ep5",
+  "log": "logs/pt_cosmos_b_green_left_5.log",
+  "original_run_id": "20261127_144855"
+}

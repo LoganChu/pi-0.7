@@ -1,0 +1,49 @@
+{
+  "prompt": "pick up the red cube and put it in the purple box",
+  "usd": "/home/logan/Desktop/robot_pick_and_place.usd",
+  "start_pose": "droid",
+  "actions": "position",
+  "match_reference": true,
+  "robot": "/DroidRef",
+  "cameras": {
+    "exterior": "/DroidRef/panda_link0/ref_exterior_camera",
+    "wrist": "/DroidRef/Gripper/Robotiq_2F_85/base_link/ref_wrist_camera"
+  },
+  "open_loop": 15,
+  "arm_gains": {
+    "stiffness": [
+      400.0,
+      400.0,
+      400.0,
+      400.0,
+      400.0,
+      400.0,
+      400.0
+    ],
+    "damping": [
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0
+    ]
+  },
+  "steps": 271,
+  "sim_seconds": 18.07,
+  "success": true,
+  "success_step": 270,
+  "policy_calls": 19,
+  "policy_ms_median": 82.9,
+  "policy_ms_first": 83.5,
+  "updates_per_step": 4,
+  "video": "runs/02_reference_setup_first_batch/reference_setup__ep3__OK_18.1s__20261125_142231.mp4",
+  "label": "reference_setup__ep3__OK_18.1s__20261125_142231",
+  "group": "02_reference_setup_first_batch",
+  "condition": "reference_setup",
+  "batch": "ref_jointpos",
+  "episode": "ep3",
+  "log": "logs/ref_jointpos_3.log",
+  "original_run_id": "20261125_142231"
+}

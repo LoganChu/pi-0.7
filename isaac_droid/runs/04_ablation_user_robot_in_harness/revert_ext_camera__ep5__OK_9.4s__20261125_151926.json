@@ -1,0 +1,63 @@
+{
+  "prompt": "pick up the red cube and put it in the purple box",
+  "usd": "/home/logan/Desktop/robot_pick_and_place.usd",
+  "start_pose": "droid",
+  "actions": "position",
+  "match_reference": true,
+  "robot_model": "stage",
+  "arm_gains_setting": "orig",
+  "gravity": "on",
+  "solver": "orig",
+  "wrist_cam_source": "ref",
+  "gripper": "ref",
+  "gripper_closed_rad": 0.785,
+  "physics_hz": 120,
+  "block_max_z": 0.196,
+  "block_final": [
+    0.4189999997615814,
+    -0.3179999887943268,
+    0.04600000008940697
+  ],
+  "robot": "/Franka",
+  "cameras": {
+    "exterior": "/World/Camera",
+    "wrist": "/Franka/Robotiq_2F_85/base_link/ref_wrist_camera"
+  },
+  "open_loop": 15,
+  "arm_gains": {
+    "stiffness": [
+      22918.312,
+      22918.312,
+      22918.312,
+      22918.312,
+      22918.312,
+      22918.312,
+      22918.312
+    ],
+    "damping": [
+      4583.663,
+      4583.663,
+      4583.663,
+      4583.663,
+      4583.663,
+      4583.663,
+      4583.663
+    ]
+  },
+  "steps": 141,
+  "sim_seconds": 9.4,
+  "success": true,
+  "success_step": 140,
+  "policy_calls": 10,
+  "policy_ms_median": 80.9,
+  "policy_ms_first": 81.6,
+  "updates_per_step": 4,
+  "video": "runs/04_ablation_user_robot_in_harness/revert_ext_camera__ep5__OK_9.4s__20261125_151926.mp4",
+  "label": "revert_ext_camera__ep5__OK_9.4s__20261125_151926",
+  "group": "04_ablation_user_robot_in_harness",
+  "condition": "revert_ext_camera",
+  "batch": "abl2_h_no_extcam",
+  "episode": "ep5",
+  "log": "logs/abl2_h_no_extcam_5.log",
+  "original_run_id": "20261125_151926"
+}
